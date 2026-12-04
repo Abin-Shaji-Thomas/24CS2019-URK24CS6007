@@ -22,3 +22,11 @@ Register Number: URK24CS6007
 
 ## Result
 Git operations are being performed.
+
+## Feature Update
+
+This content was added using a separate Git branch.
+
+Branch Name: feature-update
+
+Purpose: To demonstrate Git branching.
